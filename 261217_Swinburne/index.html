@@ -295,11 +295,11 @@
                         </div>
                         <div class="fragment" data-fragment-index="2" style="flex:1 1 0; padding:0.5em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
                             <strong>Opportunity</strong><br>
-                            <strong>Simulators</strong> and theory give us ground truth or expected behavior.<br>&rarr; Explanations can be <span style="color: rgba(255,90,90,1);">confronted</span>.
+                            <strong>Simulators</strong> and theory give us ground truth or expected behaviour.<br>&rarr; Explanations can be <span style="color: rgba(255,90,90,1);">tested</span>.
                         </div>
                         <div class="fragment" data-fragment-index="3" style="flex:1 1 0; padding:0.5em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
                             <strong>Challenge</strong><br>
-                            A discovery needs an <strong>explanation</strong> and an <strong>error bar</strong> not just a score.
+                            A discovery needs an <strong>explanation</strong> and an <strong>error bar</strong>, not just a score.
                         </div>
                     </div>
                 </div>
@@ -319,7 +319,7 @@
                             </div><br>
                             <div class="fragment" data-fragment-index="2" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">No parameter has a meaning</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">In a physical model, each parameter is a mass, a rate, a slope. Here a parameter is not aligned with a semanticity<br>&#8627; This is a <span style="color: rgba(255,90,90,1);">black box</span>.</span>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">In a physical model, each parameter is a mass, a rate, a slope. Here, a parameter is just a number<br>&#8627; This is a <span style="color: rgba(255,90,90,1);">black box</span>.</span>
                             </div>
                         </div>
                         <div style="flex:1 1 54%; text-align:center;">
@@ -407,7 +407,7 @@
                             <div class="why"><span class="bt-year" style="font-style:normal; font-size:1em;">&lt; 2012</span> Statistical ML: small, readable</div>
                             <h4>Interpretable by design</h4>
                             <div class="q">How to make a model transparent?</div>
-                            <div class="m">Small models · Decision trees · concept bottlenecks · calibrated uncertainties</div>
+                            <div class="m">Small models · decision trees · concept bottlenecks · calibrated uncertainties</div>
                         </div>
                         <div class="bt-card fragment" data-fragment-index="1" style="left:340px; top:230px; width:225px;">
                             <div class="why">&#8627; explain the output</div>
@@ -475,6 +475,7 @@
             <!-- Project 1: ML4Transients -->
             <section data-background-image="../assets/shared/vera_rubin_obs_2.png">
 
+                <!-- CHECK (science pass): the arXiv record of 2607.05393 is titled "Interpretable Human-Label-Free Deep Learning for Real-Bogus Classification with Uncertainty Quantification" and lists eight authors (also M. Guy, M. Sabalbal, M. Yassine); this slide has a shorter title and five authors. -->
                 <!-- 1.0: title / affiliations -->
                 <section data-background-image="../assets/shared/vera_rubin_obs.png">
                     <img src="../assets/shared/3.svg" class="title-left-logo" style="width: 120px; bottom: -50px;" alt="AIPHY">
@@ -490,6 +491,7 @@
                     </p>
                 </section>
 
+                <!-- CHECK (science pass): "one image every 60 s" (Rubin visits are usually quoted at about 40 s), "~10 k differences per image" and the ~4% / ~96% split are not verified against the paper. -->
                 <!-- 1a: context -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
@@ -498,15 +500,15 @@
                         <div style="flex:1 1 48%;">
                             <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">1 - Difference Image Analysis</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Vera Rubin / LSST</strong>: one image every 60 s for 10 years.<br> We care about transient objects (e.g. Supernovae).<br> ~10&nbsp;k differences per image.</span>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Vera Rubin / LSST</strong>: one image every 60 s for 10 years.<br> We care about transient objects (e.g. supernovae).<br> ~10&nbsp;k differences per image.</span>
                             </div><br>
                             <div class="fragment" data-fragment-index="1" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">2 - Real/Bogus is anomaly detection</b>
                                 <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Mostly artifacts</strong>, and <span style="color: rgba(255,90,90,1);">no labels</span>:<br> &#8627; the real ones are the anomalies.</span>
                             </div><br>
                             <div class="fragment" data-fragment-index="2" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
-                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">3 - Injection turned it into weakly supervised task</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Train</strong> on injected copies vs. all survey detections : <br>&#8627; the real transients are <strong>noisy labels</strong>.<br><span class="fragment" data-fragment-index="3"> <strong>&#8627; Predict</strong> on the survey data: the real transients come out as Transient.</span></span>
+                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">3 - Injection turns it into a weakly supervised task</b>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Train</strong> on injected copies vs. all survey detections: <br>&#8627; the real transients are <strong>noisy labels</strong>.<br><span class="fragment" data-fragment-index="3"> <strong>&#8627; Predict</strong> on the survey data: the real transients come out as Transient.</span></span>
                             </div>
                         </div>
                         <!-- right column. idx1: survey set under DIA | idx2: DIA out, survey set slides up into the train row, injection appears | idx3: survey set travels down into the centred predict row -->
@@ -556,10 +558,11 @@
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): (1) "~25x less compute" was not found in the part of the paper that could be read; the abstract says "competitive calibration relative to more expensive ensemble baselines", the body reports the best NLL / Brier / ECE. -->
                 <!-- 1b: methods + results -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">Robust training, uncertainty for free</h3>
+                    <h3 class="slide-title highlight" style="text-align:left;">Robust training and cheap uncertainty</h3>
                     <div style="display:flex; gap:1.4rem; align-items:center; text-align:left;">
                         <div style="flex:1 1 48%;">
                             <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
@@ -568,15 +571,49 @@
                             </div><br>
                             <div class="fragment" data-fragment-index="1" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">UQ: Mixing ensemble and MC Dropout</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">The two co-trained networks <em>are</em> an <strong>ensemble</strong>:<br>&#8627; <span style="color: rgba(255,90,90,1);">uncertainty for cheap</span>.</span>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">The two co-trained networks <em>are</em> an <strong>ensemble</strong>:<br>&#8627; <span style="color: rgba(255,90,90,1);">uncertainty at low cost</span>.</span>
                             </div><br>
                             <div class="fragment" data-fragment-index="2" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">Results</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">Best calibration at <span style="color: rgba(255,90,90,1);">~25&times; less compute</span> than deep ensembles.<br>&#8627; uncertainties correlate with physics (SNR, brightness).</span>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">Best calibration at <span style="color: rgba(255,90,90,1);">~25&times; less compute</span> than deep ensembles.<br>&#8627; uncertainties correlate with physics (SNR, days from maximum light).</span>
                             </div>
                         </div>
-                        <div style="flex:1 1 52%; text-align:center;">
-                            <img data-src="img_contents/UQ_calib.png" class="plain" style="width:auto; max-width:100%; max-height:380px; margin:0; border-radius:8px;"></img>
+                        <!-- right: scheme of co-teaching -> scheme of MC dropout in the two networks -> calibration result, stacked in one grid cell -->
+                        <div style="flex:1 1 52%; display:grid; align-items:center; justify-items:center; min-width:0;">
+                            <div class="fragment fade-out" data-fragment-index="1" style="grid-area:1/1; width:100%;">
+                                <svg viewBox="0 0 540 380" style="display:block; width:100%; max-height:380px;" role="img" aria-label="Co-teaching: two networks each keep their low-loss samples and use them to train the other">
+                                    <defs>
+                                        <marker id="ct-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#d9dee7"/></marker>
+                                        <marker id="ct-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e3b341"/></marker>
+                                    </defs>
+                                    <rect x="34" y="128" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.8)" stroke-width="1"/><rect x="60" y="128" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="34" y="154" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.8)" stroke-width="1"/><rect x="60" y="154" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.8)" stroke-width="1"/><rect x="34" y="180" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="60" y="180" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.8)" stroke-width="1"/><rect x="34" y="206" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="60" y="206" width="18" height="18" rx="3" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.8)" stroke-width="1"/>
+                                    <text x="56" y="116" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#d9dee7">batch</text>
+                                    <text x="56" y="252" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="rgba(255,90,90,1)"><tspan x="56" dy="0">red: wrong</tspan><tspan x="56" dy="15">label</tspan></text>
+                                    <path d="M98,160 L166,104" fill="none" stroke="#d9dee7" stroke-width="2.2" marker-end="url(#ct-w)"/><path d="M98,200 L166,268" fill="none" stroke="#d9dee7" stroke-width="2.2" marker-end="url(#ct-w)"/>
+                                    <rect x="172" y="62" width="120" height="62" rx="10" fill="rgba(0,0,0,0.35)" stroke="#e3b341" stroke-width="2"/><text x="232" y="99" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Network A</text><rect x="172" y="246" width="120" height="62" rx="10" fill="rgba(0,0,0,0.35)" stroke="#e3b341" stroke-width="2"/><text x="232" y="283" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Network B</text>
+                                    <path d="M292,82 L350,72" fill="none" stroke="#d9dee7" stroke-width="2.2" marker-end="url(#ct-w)"/><path d="M292,286 L350,306" fill="none" stroke="#d9dee7" stroke-width="2.2" marker-end="url(#ct-w)"/>
+                                    
+                                    <rect x="360" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="380" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="400" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="420" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="440" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="468" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="488" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="508" y="63" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><text x="408" y="50" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e3b341">low loss: kept</text><text x="496" y="50" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)">discarded</text>
+                                    <rect x="360" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="380" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="400" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="420" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="440" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.55)" stroke="#e3b341" stroke-width="2.2"/><rect x="468" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="488" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><rect x="508" y="301" width="16" height="16" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,90,90,1)" stroke-width="2.2"/><text x="408" y="340" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e3b341">low loss: kept</text><text x="496" y="340" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)">discarded</text>
+                                    <path d="M408,86 C408,170 350,250 298,268" fill="none" stroke="#e3b341" stroke-width="2.2" marker-end="url(#ct-r)"/><path d="M408,294 C408,210 350,130 298,104" fill="none" stroke="#e3b341" stroke-width="2.2" marker-end="url(#ct-r)"/>
+                                    <text x="482" y="186" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#e3b341"><tspan x="482" dy="0">train</tspan><tspan x="482" dy="17">the other</tspan></text>
+                                </svg>
+                            </div>
+                            <div class="fragment fade-in-then-out" data-fragment-index="1" style="grid-area:1/1; width:100%;">
+                                <svg viewBox="0 0 540 380" style="display:block; width:100%; max-height:380px;" role="img" aria-label="MC dropout: the same network is run several times, each time with random neurons of one layer switched off, giving a spread of predictions">
+                                    <defs><marker id="mc-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#d9dee7"/></marker></defs>
+                                    <rect x="232" y="26" width="40" height="320" rx="20" fill="rgba(255,90,90,0.10)" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                    <text x="252" y="18" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)">dropout layer</text>
+                                    <text x="4" y="82" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">inference 1</text><line x1="92" y1="54" x2="172" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="54" x2="172" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="54" x2="172" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="54" x2="172" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="78" x2="172" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="78" x2="172" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="78" x2="172" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="78" x2="172" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="102" x2="172" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="102" x2="172" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="102" x2="172" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="102" x2="172" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="42" x2="252" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="42" x2="252" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="42" x2="252" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="42" x2="252" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="66" x2="252" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="66" x2="252" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="66" x2="252" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="66" x2="252" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="90" x2="252" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="90" x2="252" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="90" x2="252" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="90" x2="252" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="114" x2="252" y2="42" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="114" x2="252" y2="66" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="114" x2="252" y2="90" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="114" x2="252" y2="114" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="66" x2="332" y2="78" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="114" x2="332" y2="78" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><circle cx="92" cy="54" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="78" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="102" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="42" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="66" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="90" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="114" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="42" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,38 L256,46 M256,38 L248,46" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="252" cy="66" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="90" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,86 L256,94 M256,86 L248,94" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="252" cy="114" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="332" cy="78" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><path d="M346,78 L410,166" fill="none" stroke="#d9dee7" stroke-width="1.6" marker-end="url(#mc-w)"/><text x="4" y="190" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">inference 2</text><line x1="92" y1="162" x2="172" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="162" x2="172" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="162" x2="172" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="162" x2="172" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="186" x2="172" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="186" x2="172" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="186" x2="172" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="186" x2="172" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="210" x2="172" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="210" x2="172" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="210" x2="172" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="210" x2="172" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="150" x2="252" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="150" x2="252" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="150" x2="252" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="150" x2="252" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="174" x2="252" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="174" x2="252" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="174" x2="252" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="174" x2="252" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="198" x2="252" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="198" x2="252" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="198" x2="252" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="198" x2="252" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="222" x2="252" y2="150" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="222" x2="252" y2="174" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="222" x2="252" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="222" x2="252" y2="222" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="150" x2="332" y2="186" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="198" x2="332" y2="186" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><circle cx="92" cy="162" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="186" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="210" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="150" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="174" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="198" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="222" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="150" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="174" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,170 L256,178 M256,170 L248,178" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="252" cy="198" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="222" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,218 L256,226 M256,218 L248,226" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="332" cy="186" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><path d="M346,186 L410,187" fill="none" stroke="#d9dee7" stroke-width="1.6" marker-end="url(#mc-w)"/><text x="4" y="298" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">inference 3</text><line x1="92" y1="270" x2="172" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="270" x2="172" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="270" x2="172" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="270" x2="172" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="294" x2="172" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="294" x2="172" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="294" x2="172" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="294" x2="172" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="318" x2="172" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="318" x2="172" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="318" x2="172" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="92" y1="318" x2="172" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="258" x2="252" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="258" x2="252" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="258" x2="252" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="258" x2="252" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="282" x2="252" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="282" x2="252" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="282" x2="252" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="282" x2="252" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="306" x2="252" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="306" x2="252" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="306" x2="252" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="306" x2="252" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="330" x2="252" y2="258" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="330" x2="252" y2="282" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="330" x2="252" y2="306" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="172" y1="330" x2="252" y2="330" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="306" x2="332" y2="294" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><line x1="252" y1="330" x2="332" y2="294" stroke="rgba(255,255,255,0.35)" stroke-width="1"/><circle cx="92" cy="270" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="294" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="92" cy="318" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="258" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="282" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="306" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="172" cy="330" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="258" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,254 L256,262 M256,254 L248,262" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="252" cy="282" r="8" fill="#3a3f47" stroke="rgba(255,90,90,1)" stroke-width="1.5" stroke-dasharray="3 2"/><path d="M248,278 L256,286 M256,278 L248,286" stroke="rgba(255,90,90,1)" stroke-width="1.5"/><circle cx="252" cy="306" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="252" cy="330" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><circle cx="332" cy="294" r="8" fill="#ffffff" stroke="#202124" stroke-width="1.2"/><path d="M346,294 L410,203" fill="none" stroke="#d9dee7" stroke-width="1.6" marker-end="url(#mc-w)"/>
+                                    <text x="212" y="370" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#d9dee7">one network, same image, <tspan fill="rgba(255,90,90,1)">random neurons off</tspan></text>
+                                    <line x1="422" y1="120" x2="422" y2="250" stroke="#d9dee7" stroke-width="1.5"/><path d="M416,120 H428 M416,250 H428" stroke="#d9dee7" stroke-width="1.5"/>
+                                    <text x="422" y="110" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">real</text><text x="422" y="267" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">bogus</text>
+                                    <circle cx="422" cy="166" r="6" fill="rgba(255,90,90,1)" stroke="rgba(0,0,0,0.5)"/><circle cx="422" cy="187" r="6" fill="rgba(255,90,90,1)" stroke="rgba(0,0,0,0.5)"/><circle cx="422" cy="203" r="6" fill="rgba(255,90,90,1)" stroke="rgba(0,0,0,0.5)"/>
+                                    <path d="M438,164 H446 V205 H438" fill="none" stroke="rgba(255,90,90,1)" stroke-width="2"/>
+                                    <text x="452" y="181" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)"><tspan x="452" dy="0">spread</tspan><tspan x="452" dy="16">= UQ</tspan></text>
+                                </svg>
+                            </div>
+                            <img data-src="img_contents/UQ_calib.png" class="plain fragment" data-fragment-index="2" style="grid-area:1/1; width:auto; max-width:100%; max-height:380px; margin:0; border-radius:8px;"></img>
                         </div>
                     </div>
                     </div>
@@ -585,7 +622,7 @@
                 <!-- 1b-0: sampling around a solution vs training from a new initialization -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.2rem 2rem; border-radius: 12px; max-width: 97%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">Two ways to get many predictions</h3>
+                    <h3 class="slide-title highlight" style="text-align:left;">Why do ensemble methods work so well?</h3>
                     <p style="font-size:0.5em; margin:0.2em 0 0; text-align:left; opacity:0.9;">
                         <svg width="14" height="14" style="vertical-align:middle;"><circle cx="7" cy="7" r="4" fill="#1b1b1b" stroke="rgba(255,255,255,0.8)" stroke-width="1.3"/></svg> random start &nbsp;&nbsp;
                         <svg width="14" height="14" style="vertical-align:middle;"><circle cx="7" cy="7" r="6" fill="#e3b341"/></svg> trained from scratch &nbsp;&nbsp;
@@ -608,19 +645,19 @@
                             <span style="font-size:0.55em; line-height:1.3; display:block; color:#d9dee7;">few trainings &times; many samples<br>spread <strong>between</strong> and <strong>within</strong> modes</span>
                         </div>
                     </div>
-                    <p class="fragment" data-fragment-index="3" style="font-size:0.7em; margin:0.8em 0 0;">Each valley: a solution that fits the data equally well, a <strong>mode</strong>. <span style="opacity:0.7;">(height = loss)</span></p>
+                    <p class="fragment" data-fragment-index="3" style="font-size:0.7em; margin:0.8em 0 0;"><br>Reaching a new <strong>mode</strong> is possible only through a new initialisation. </p>
                     </div>
                 </section>
 
                 <!-- 1b-bis: modes, transposed to PDF fits -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.2rem 2rem; border-radius: 12px; max-width: 97%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">Why mix them? Uncertainty lives in modes</h3>
+                    <h3 class="slide-title highlight" style="text-align:left;">From weight modes to functional modes</h3>
                     <div style="display:flex; gap:1.2rem; align-items:center; text-align:left;">
                         <div style="flex:1 1 44%;">
                             <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
-                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">Training is not unique</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">Same data, different trainings &rarr; different functional <strong>modes</strong>.</span>
+                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">On another example</b>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">Parton distribution function (PDF) fits: an inverse problem, with limited data.</span>
                             </div><br>
                             <div class="fragment" data-fragment-index="1" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
                                 <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">Two kinds of spread</b>
@@ -633,7 +670,7 @@
                             <p class="fragment" data-fragment-index="2" style="margin:0.6em 0 0; text-align:center;"><img src="https://img.shields.io/badge/hep--ph-arXiv%3A2701.xxxxx-B31B1B?logo=arxiv" height="22" style="margin:0;" alt="arXiv:2701.xxxxx"></p>
                         </div>
                         <div class="fragment" data-fragment-index="2" style="flex:1 1 56%; text-align:center;">
-                            <img data-src="plots/uq_modes_pdf.png" class="plain" style="width:auto; max-width:100%; max-height:450px; margin:0; border-radius:8px; background:#fff;"></img>
+                            <img data-src="plots/uq_modes_pdf_lowdata.png" class="plain" style="width:auto; max-width:100%; max-height:450px; margin:0; border-radius:8px; background:#fff;"></img>
                             <p style="font-size:0.45em; opacity:0.8; margin:0.2em 0 0;">Top: inside the network. Bottom: its prediction. Grey: 100 independent trainings.</p>
                         </div>
                     </div>
@@ -713,7 +750,7 @@
                             <!-- step 0 -->
                             <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.15em 0 0.15em 0.6em;">
                                     <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">Reverse engineering with mechanistic interpretability</b>
-                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Read the concepts the model represents internally.</span>
+                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Dissecting the internal mechanisms of the model.</span>
                                 </div>
                             <!-- step 1 -->
                             <div class="fragment" data-fragment-index="1">
@@ -728,7 +765,7 @@
                                 <div style="color:rgba(255,90,90,0.9); font-weight:900; font-size:0.65em; line-height:1; padding-left:0.55em; margin-bottom:0.25rem;">&#8595;</div>
                                 <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.15em 0 0.15em 0.6em;">
                                     <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">Sparse autoencoder</b>
-                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Re-express activations in a larger, sparse dictionary &rarr; one latent &asymp; one concept.<br><em>&#8627; the &ldquo;spectral lines&rdquo; of the model.</em></span>
+                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Re-express activations in a larger, sparse dictionary &rarr; one latent &asymp; one concept.<br><em>&#8627; But no guarantee of semantic alignment.</em></span>
                                 </div>
                             </div>
                         </div>
@@ -770,52 +807,49 @@
                 <!-- 4a-bis: IceCube and direction reconstruction -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">IceCube: where did the neutrino come from?</h3>
+                    <h3 class="slide-title highlight" style="text-align:left;">IceCube: mapping the universe using neutrinos</h3>
                     <div style="display:grid; grid-template-columns:0.9fr 1.25fr; gap:1.4rem; align-items:center; text-align:left;">
                         <div style="display:flex; flex-direction:column; gap:0.25rem;">
                             <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.15em 0 0.15em 0.6em;">
                                     <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">A neutrino telescope in the ice</b>
-                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Strings of light sensors, deep under the South Pole.</span>
+                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">An event: a sequence of light pulses.<br>&#8627; each pulse: <strong>time</strong>, <strong>charge</strong> (amount of light), <strong>sensor</strong>.</span>
                                 </div>
                             <div class="fragment" data-fragment-index="1">
                                 <div style="color:rgba(255,90,90,0.9); font-weight:900; font-size:0.65em; line-height:1; padding-left:0.55em; margin-bottom:0.25rem;">&#8595;</div>
                                 <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.15em 0 0.15em 0.6em;">
-                                    <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">An event: a pattern of light</b>
-                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">A neutrino interacts; each sensor records when, and how much.</span>
-                                </div>
-                            </div>
-                            <div class="fragment" data-fragment-index="2">
-                                <div style="color:rgba(255,90,90,0.9); font-weight:900; font-size:0.65em; line-height:1; padding-left:0.55em; margin-bottom:0.25rem;">&#8595;</div>
-                                <div style="border-left:4px solid rgba(255,90,90,0.9); padding:0.15em 0 0.15em 0.6em;">
-                                    <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">The task: reconstruct the direction</b>
-                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Point back to the source.<br><em>&#8627; done by a foundation model, PolarBERT.</em></span>
+                                    <b style="display:block; color:#fff; font-size:0.75em; line-height:1.2;">The task: trace it back</b>
+                                    <span style="display:block; color:#d9dee7; font-size:0.6em; line-height:1.25;">Reconstruct the direction, find the source.<br><em>&#8627; done by a foundation model, PolarBERT.</em></span>
                                 </div>
                             </div>
                         </div>
                         <div>
-                            <svg viewBox="0 0 560 420" style="display:block; width:100%; max-height:400px;" role="img" aria-label="IceCube: strings of light sensors in the ice, a neutrino event, and the direction to reconstruct">
-                                <!-- detector: ice, surface, strings of sensors -->
-                                <rect x="60" y="70" width="460" height="330" fill="rgba(120,180,255,0.10)"/>
-                                <line x1="30" y1="70" x2="550" y2="70" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
-                                <text x="34" y="62" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">South Pole</text>
-                                <line x1="110" y1="70" x2="110" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="170" y1="70" x2="170" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="230" y1="70" x2="230" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="290" y1="70" x2="290" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="350" y1="70" x2="350" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="410" y1="70" x2="410" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/><line x1="470" y1="70" x2="470" y2="388" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-                                <circle cx="110" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="110" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="170" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="230" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="290" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="350" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="410" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="190" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="214" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="238" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="262" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="286" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="310" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="334" r="2.6" fill="rgba(255,255,255,0.45)"/><circle cx="470" cy="358" r="2.6" fill="rgba(255,255,255,0.45)"/>
-                                <g font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7" text-anchor="end"><text x="98" y="194">1.5 km</text><text x="98" y="384">2.5 km</text></g>
-                                <text x="290" y="412" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">5,160 light sensors in 1 km&sup3; of ice</text>
-                                <!-- step 1: a neutrino interacts, the light is recorded -->
-                                <g class="fragment" data-fragment-index="1">
-                                    <line x1="505" y1="22" x2="380" y2="141" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.8"/>
-                                    <line x1="380" y1="141" x2="150" y2="360" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/>
-                                    <text x="452" y="96" font-family="Inter, system-ui, sans-serif" font-size="14" font-style="italic" fill="#ffffff">&nu;</text>
-                                    <circle cx="170" cy="286" r="3.5" fill="#df4c45" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="170" cy="310" r="6.4" fill="#dd4343" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="170" cy="334" r="9.3" fill="#db3941" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="170" cy="358" r="8.1" fill="#d92f3f" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="230" cy="238" r="4.6" fill="#e9794f" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="230" cy="262" r="7.5" fill="#e7704d" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="230" cy="286" r="9.9" fill="#e5664b" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="230" cy="310" r="7.0" fill="#e35c49" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="230" cy="334" r="4.1" fill="#e15247" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="290" cy="190" r="5.7" fill="#f3a659" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="290" cy="214" r="8.6" fill="#f09c57" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="290" cy="238" r="8.8" fill="#ee9355" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="290" cy="262" r="5.9" fill="#ec8953" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="350" cy="190" r="7.7" fill="#f8bf5f" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="350" cy="214" r="4.8" fill="#f6b65d" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/>
-                                    <text x="512" y="300" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7"><tspan x="512" dy="0">colour: arrival time</tspan><tspan x="512" dy="15">size: amount of light</tspan></text>
+                            <svg viewBox="0 0 560 420" style="display:block; width:100%; max-height:400px;" role="img" aria-label="A neutrino crosses the Earth and is detected by IceCube at the South Pole; its direction points back to the source">
+                                <defs><clipPath id="ic-inset"><rect x="372" y="236" width="172" height="168" rx="8"/></clipPath></defs>
+                                <!-- the Earth, with the detector at the South Pole -->
+                                <circle cx="200" cy="205" r="150" fill="rgba(120,180,255,0.13)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                                <text x="200" y="210" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#d9dee7" opacity="0.7">Earth</text>
+                                <rect x="189" y="333" width="22" height="20" rx="2" fill="rgba(0,0,0,0.4)" stroke="rgba(255,90,90,1)" stroke-width="1.5"/>
+                                <path d="M194.5,336 V350 M200,336 V350 M205.5,336 V350" stroke="#ffffff" stroke-width="1" opacity="0.8"/>
+                                <text x="200" y="378" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#d9dee7">IceCube, South Pole</text>
+                                <!-- zoom on the detector -->
+                                <path d="M211,333 L372,236 M211,353 L372,404" stroke="rgba(255,90,90,0.6)" stroke-width="1" stroke-dasharray="3 3"/>
+                                <rect x="372" y="236" width="172" height="168" rx="8" fill="rgba(0,0,0,0.35)" stroke="rgba(255,90,90,0.9)" stroke-width="1.5"/>
+                                <line x1="392" y1="244" x2="392" y2="396" stroke="rgba(255,255,255,0.25)" stroke-width="1"/><line x1="425" y1="244" x2="425" y2="396" stroke="rgba(255,255,255,0.25)" stroke-width="1"/><line x1="458" y1="244" x2="458" y2="396" stroke="rgba(255,255,255,0.25)" stroke-width="1"/><line x1="491" y1="244" x2="491" y2="396" stroke="rgba(255,255,255,0.25)" stroke-width="1"/><line x1="524" y1="244" x2="524" y2="396" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+                                <circle cx="392" cy="256" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="278" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="300" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="322" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="344" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="366" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="392" cy="388" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="256" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="278" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="300" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="322" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="344" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="366" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="425" cy="388" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="256" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="278" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="300" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="322" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="344" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="366" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="458" cy="388" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="256" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="278" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="300" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="322" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="344" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="366" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="491" cy="388" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="256" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="278" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="300" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="322" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="344" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="366" r="2.6" fill="rgba(255,255,255,0.5)"/><circle cx="524" cy="388" r="2.6" fill="rgba(255,255,255,0.5)"/>
+                                <text x="458" y="418" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">light sensors in 1 km&sup3; of ice</text>
+                                <!-- a neutrino crosses the Earth and leaves light in the detector -->
+                                <g>
+                                    <line x1="430" y1="35" x2="200" y2="344" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.9"/>
+                                    <text x="300" y="232" font-family="Inter, system-ui, sans-serif" font-size="15" font-style="italic" fill="#ffffff">&nu;</text>
+                                    <g clip-path="url(#ic-inset)"><line x1="514.7" y1="243.8" x2="398.3" y2="400.2" stroke="#ffffff" stroke-width="1.5" opacity="0.8"/></g>
+                                    <circle cx="392" cy="366" r="3.5" fill="#dc3d42" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="392" cy="388" r="6.1" fill="#d82c3e" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="425" cy="322" r="3.5" fill="#e7714e" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="425" cy="344" r="6.2" fill="#e4604a" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="425" cy="366" r="8.4" fill="#e04f46" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="425" cy="388" r="5.8" fill="#dc3f42" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="458" cy="278" r="3.6" fill="#f2a659" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="458" cy="300" r="6.2" fill="#ef9555" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="458" cy="322" r="8.4" fill="#eb8452" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="458" cy="344" r="5.7" fill="#e8734e" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="491" cy="256" r="6.3" fill="#fac961" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="491" cy="278" r="8.3" fill="#f6b85d" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="491" cy="300" r="5.7" fill="#f3a85a" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/><circle cx="524" cy="256" r="5.7" fill="#fedc65" stroke="rgba(0,0,0,0.5)" stroke-width="0.8"/>
                                 </g>
-                                <!-- step 2: the task: point back to the source -->
-                                <g class="fragment" data-fragment-index="2">
-                                    <line x1="400" y1="122" x2="481" y2="44.6" stroke="rgba(255,90,90,1)" stroke-width="4" stroke-linecap="round"/>
-                                    <path d="M490,36 L484.5,51 L475,41 Z" fill="rgba(255,90,90,1)"/>
-                                    <text x="497" y="31" font-family="Inter, system-ui, sans-serif" font-size="24" fill="#e3b341">&#9733;</text>
-                                    <text x="395" y="40" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="rgba(255,90,90,1)">direction &rarr; source on the sky&nbsp;?</text>
+                                <!-- fragment: the task, trace it back to the source -->
+                                <g class="fragment" data-fragment-index="1">
+                                    <line x1="350" y1="142.5" x2="411.6" y2="59.2" stroke="rgba(255,90,90,1)" stroke-width="4" stroke-linecap="round"/>
+                                    <path d="M420,48 L416.8,63.1 L406.4,55.3 Z" fill="rgba(255,90,90,1)"/>
+                                    <text x="424" y="38" font-family="Inter, system-ui, sans-serif" font-size="26" fill="#e3b341">&#9733;</text>
+                                    <text x="455" y="70" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="rgba(255,90,90,1)"><tspan x="440" dy="0">direction</tspan><tspan x="440" dy="17">&rarr; source&nbsp;?</tspan></text>
                                 </g>
                             </svg>
                         </div>
@@ -823,40 +857,90 @@
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): "8M-parameter" and "100M IceCube events" were not found in the paper text that could be read (it describes an eight-block transformer with a 256-dimensional CLS state, on simulated events). -->
                 <!-- 4b: context -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
                     <h3 class="slide-title highlight" style="text-align:left;">Opening the black box of a foundation model</h3>
                     <div style="text-align:left;">
                         <ul>
-                            <li><strong>PolarBERT</strong>: 8M-parameter foundation model pretrained on 100M IceCube events &mdash; powerful, but opaque.</li>
-                            <li>A <span style="color: rgba(215, 0, 0, 0.95);">Sparse Autoencoder</span> on the <code>CLS</code> state untangles them into candidate interpretable latents.</li>
+                            <li><strong>PolarBERT</strong>: 8M-parameter foundation model pretrained on 100M IceCube events.</li>
+                            <li>A <span style="color: rgba(215, 0, 0, 0.95);">Sparse Autoencoder</span> trained on the <code>CLS</code> state.</li>
                         </ul>
                     </div>
-                    <img data-src="../assets/shared/neutrino_mechanistic_interpretability_overview.png" class="plain" style="width:100%; max-width:900px; max-height:330px; object-fit:contain; border-radius:8px; margin-top:0.3em; background:#fff;"></img>
+                    <img data-src="../assets/shared/neutrino_mechanistic_interpretability_overview.png" class="plain" style="width:100%; max-width:900px; max-height:240px; object-fit:contain; border-radius:8px; margin-top:0.3em; background:#fff;"></img>
+                    <!-- the latent qualification protocol, in three steps -->
+                    <div class="fragment" data-fragment-index="1">
+                    <div style="display:flex; gap:0.5rem; text-align:left; margin-top:0.5em;">
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>1. Identify</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3;">Does the latent respond to the concept?<br>&#8627; <span style="color: rgba(255,90,90,1);">identified</span></div>
+                        </div>
+                        <div style="align-self:center; color:rgba(255,90,90,1); font-weight:900; font-size:0.7em;">&rarr;</div>
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>2. Validate</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3;">Does it survive matched controls?<br>&#8627; <span style="color: rgba(255,90,90,1);">validated</span></div>
+                        </div>
+                        <div style="align-self:center; color:rgba(255,90,90,1); font-weight:900; font-size:0.7em;">&rarr;</div>
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>3. Intervene</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3;">Does changing it change the output?<br>&#8627; <span style="color: rgba(255,90,90,1);">causally used</span></div>
+                        </div>
+                    </div>
+                    <p style="font-size:0.5em; opacity:0.8; margin:0.5em 0 0;">Independent data at each step, repeated over 4 SAE trainings. &nbsp;
+                    </p>
+                    </div>
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): z_bc appears in 4/4 trainings but passes every validation check in 3/4; z_aux responses appear in 3/4 but pass validation only in the reference training. -->
                 <!-- 4b: methods & expected results -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
                     <h3 class="slide-title highlight" style="text-align:left;">A validated atlas of physical concepts</h3>
-                    <div style="text-align:left;">
-                        <ul style="font-size:0.85em;">
-                            <li>SAE interpretability is a <strong>hypothesis to test</strong>: association (AUROC) &rarr; selectivity (matched controls) &rarr; intervention.</li>
-                            <li>Validated latents: <strong>bright + clean</strong> events (AUROC .91, 4/4 seeds), auxiliary activity, detector depth (AUROC .986).</li>
-                        </ul>
+                    <p style="text-align:left; font-size:0.6em; margin:0.2em 0 0.4em;">Three latents pass the protocol:</p>
+                    <div style="display:flex; gap:0.8rem; text-align:left; margin-bottom:0.5em;">
+                        <div style="flex:1 1 0; padding:0.45em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>Bright, clean events</strong> <span style="opacity:0.7;">\(z_{bc}\)</span></div>
+                            <div style="font-size:0.55em; line-height:1.3;">separation <span style="color: rgba(255,90,90,1);">0.91</span> &nbsp;&middot;&nbsp; found in 4/4 trainings</div>
+                        </div>
+                        <div style="flex:1 1 0; padding:0.45em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>Low-quality pulses</strong> <span style="opacity:0.7;">\(z_{aux}\)</span></div>
+                            <div style="font-size:0.55em; line-height:1.3;">separation <span style="color: rgba(255,90,90,1);">0.84</span> &nbsp;&middot;&nbsp; found in 3/4 trainings</div>
+                        </div>
+                        <div style="flex:1 1 0; padding:0.45em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.7em;"><strong>Depth in the detector</strong> <span style="opacity:0.7;">\(z_{depth}\)</span></div>
+                            <div style="font-size:0.55em; line-height:1.3;">separation <span style="color: rgba(255,90,90,1);">0.986</span> &nbsp;&middot;&nbsp; early layers only</div>
+                        </div>
                     </div>
+                    <p style="text-align:left; font-size:0.45em; opacity:0.7; margin:0 0 0.5em;">Separation: AUROC on held-out events, 0.5 = chance, 1 = perfect.</p>
                     <img data-src="plots/events_ladder_zbc.png" class="plain" style="width:100%; max-width:950px; max-height:300px; object-fit:contain; border-radius:8px; background:#fff;"></img>
                     <p style="font-size:0.8em; opacity:0.85; margin-top:0.3em;">Events ordered by increasing activation of the bright-clean latent \(z_{bc}\).</p>
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): "remove z_bc: +0.06 deg" differs from the papers: +0.04 deg in the workshop paper (Table 2), +0.034 deg in arXiv:2608.26090v2. The other values match. -->
                 <!-- 4c: causal test -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
                     <h3 class="slide-title highlight" style="text-align:left;">Who actually uses the atlas?</h3>
-                    <p style="text-align:left; font-size:0.85em;">Zero the latent, decode, push through the <strong>frozen</strong> heads; compare with 20 firing-rate-matched control latents.</p>
+                    <!-- the intervention test, as a three-step recipe -->
+                    <div style="display:flex; gap:0.5rem; text-align:left; margin:0.3em 0 0.7em;">
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.68em;"><strong>1. Switch one latent off</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3; color:#d9dee7;">set its activation to zero</div>
+                        </div>
+                        <div style="align-self:center; color:rgba(255,90,90,1); font-weight:900; font-size:0.7em;">&rarr;</div>
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.68em;"><strong>2. Re-run the outputs</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3; color:#d9dee7;">the model itself is untouched</div>
+                        </div>
+                        <div style="align-self:center; color:rgba(255,90,90,1); font-weight:900; font-size:0.7em;">&rarr;</div>
+                        <div style="flex:1 1 0; padding:0.4em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                            <div style="font-size:0.68em;"><strong>3. Compare with controls</strong></div>
+                            <div style="font-size:0.55em; line-height:1.3; color:#d9dee7;">same test on 20 similar latents</div>
+                        </div>
+                    </div>
                     <table style="width:100%; border-collapse:collapse; font-size:0.7em; text-align:left;">
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.3);">
                             <th style="padding:0.3em 0.6em;">Intervention</th><th style="padding:0.3em 0.6em;">Direction head \(\Delta\psi\)</th><th class="fragment" data-fragment-index="1" style="padding:0.3em 0.6em;">Uncertainty head</th>
@@ -872,12 +956,12 @@
                     <!-- Takeaway: science as a rigorous testbed for mechanistic interpretability -->
                     <div class="fragment" data-fragment-index="2" style="display:flex; gap:1rem; text-align:left; font-size:0.58em; line-height:1.3; margin-top:0.6em;">
                         <div style="flex:1 1 0; padding:0.5em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
-                            <strong>Science makes mechanistic interpretability rigorous:</strong><br>
-                            Physics concepts are <strong>quantitative</strong> (energy, depth, event quality) with simulated ground truth &rarr; every latent is <span style="color: rgba(255,90,90,1);">tested</span>: association, selectivity, causal intervention.
+                            <strong>Physics has ground truth:</strong><br>
+                            Concepts are <span style="color: rgba(255,90,90,1);">measured</span>, not judged by eye.
                         </div>
                         <div style="flex:1 1 0; padding:0.5em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
                             <strong>Back to LLMs:</strong><br>
-                            LLM concepts are fuzzy and judged by eye. Scientific foundation models are a <strong>testbed</strong> where interpretability methods can be validated, and the lessons <span style="color: rgba(255,90,90,1);">transferred back</span>.
+                            A <span style="color: rgba(255,90,90,1);">testbed</span> to validate interpretability methods.
                         </div>
                     </div>
                     </div>
@@ -904,6 +988,7 @@
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): "pretrained on 7 datasets" is not stated in arXiv:2611.27079 (it only mentions 10 classes tied to the pretraining datasets); check against the OmniLearned paper. -->
                 <!-- 5a: the flaw -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
@@ -915,12 +1000,8 @@
                                 <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>OmniLearned</strong>: pretrained on 7 datasets of LHC jets.<br>&#8627; which particle made this spray of particles?</span>
                             </div><br>
                             <div class="fragment" data-fragment-index="1" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
-                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">2 - A physics rule: infrared safety</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">Adding one <strong>very soft particle</strong> must change nothing.</span>
-                            </div><br>
-                            <div class="fragment" data-fragment-index="2" style="border-left:4px solid rgba(255,90,90,0.9); padding:0.2em 0 0.2em 0.7em; margin-bottom:0.7em;">
-                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">3 - The model breaks it</b>
-                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;">One photon with <strong>0.1%</strong> of the jet momentum:<br>&#8627; W-jet efficiency <span style="color: rgba(255,90,90,1);">80% &rarr; 54%</span>.</span>
+                                <b style="display:block; color:#fff; font-size:0.8em; line-height:1.2;">2 - It breaks a physics rule</b>
+                                <span style="display:block; color:#d9dee7; font-size:0.62em; line-height:1.3;"><strong>Infrared safety</strong>: one very soft particle must change nothing.<br>&#8627; one photon with <strong>0.1%</strong> of the jet momentum: W-jet efficiency <span style="color: rgba(255,90,90,1);">80% &rarr; 54%</span>.</span>
                             </div>
                         </div>
                         <!-- right: same jet, with and without one soft photon -->
@@ -938,7 +1019,7 @@
                                 <text x="250" y="72" style="font-size:19px; font-weight:bold" fill="#e6eef6">&#8594; &ldquo;W jet&rdquo;</text>
                                 <text x="250" y="96" style="font-size:15px" fill="rgba(255,255,255,0.7)">efficiency 80%</text>
                                 <!-- same jet + soft photon -->
-                                <g class="fragment" data-fragment-index="2">
+                                <g class="fragment" data-fragment-index="1">
                                     <g stroke="rgba(255,255,255,0.85)" stroke-linecap="round">
                                         <line x1="40" y1="240" x2="200" y2="190" stroke-width="5"/>
                                         <line x1="40" y1="240" x2="210" y2="222" stroke-width="7"/>
@@ -970,7 +1051,7 @@
                         </div>
                         <div class="fragment" data-fragment-index="1" style="flex:1 1 0;">
                             <img data-src="plots/wsp_attention_head_grid_photon_cls_hd.png" class="plain" style="width:100%; height:340px; object-fit:contain; margin:0; border-radius:8px; background:#fff;"></img>
-                            <p style="font-size:0.62em; margin:0.3em 0 0;"><strong>Look inside</strong>: one head puts <span style="color: rgba(255,90,90,1);">57%</span> of its attention on that photon.<br>Restoring it removes 58% of the effect.</p>
+                            <p style="font-size:0.62em; margin:0.3em 0 0;"><strong>Look inside</strong>: one head puts <span style="color: rgba(255,90,90,1);">57%</span> of its attention on that photon.
                         </div>
                     </div>
                     </div>
@@ -979,22 +1060,25 @@
                 <!-- 5c: why: a dataset shortcut -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.5rem 2.4rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">Why? It learned the dataset, not the physics</h3>
-                    <div style="text-align:left;">
-                        <ul style="font-size:0.8em;">
-                            <li>The pretraining datasets have <strong>different detection thresholds</strong> for soft particles.</li>
-                            <li class="fragment" data-fragment-index="1">One soft photon &rarr; <span style="color: rgba(215, 0, 0, 0.95);">&ldquo;this jet comes from the other dataset&rdquo;</span> (99% &rarr; 1.5% for its true one).</li>
-                        </ul>
+                    <h3 class="slide-title highlight" style="text-align:left;">A broken representation</h3>
+                    <!-- step 0: what we see: the representation is broken -->
+                    <p style="text-align:left; font-size:0.65em; margin:0.2em 0 0.3em;">Each point: one jet, as the model represents it. With one soft photon (<span style="color:#e09a2b;">orange</span>, <span style="color:#3aa25a;">green</span>), jets <span style="color: rgba(255,90,90,1);">jump to another cluster after block 6</span>.</p>
+                    <img data-src="plots/wsp_latent_umap_original_b7.png" class="plain" style="width:100%; max-width:860px; max-height:300px; object-fit:contain; border-radius:8px; margin:0; background:#fff;"></img>
+                    <!-- step 1: why: the datasets -->
+                    <div class="fragment" data-fragment-index="1" style="text-align:left; font-size:0.6em; line-height:1.3; margin-top:0.5em; padding:0.45em 0.7em; border-left:4px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                        <strong>Why? That cluster is another dataset</strong> (grey), with a <strong>different detection threshold</strong> for soft particles.<br>
+                        &#8627; one soft photon = <span style="color: rgba(255,90,90,1);">&ldquo;this jet comes from the other dataset&rdquo;</span> (99% &rarr; 1.5% for its true one).
                     </div>
-                    <img data-src="plots/wsp_latent_umap_original_hd.png" class="plain" style="width:100%; max-width:860px; max-height:330px; object-fit:contain; border-radius:8px; margin-top:0.3em; background:#fff;"></img>
-                    <p class="fragment" data-fragment-index="2" style="font-size:0.75em; opacity:0.9; margin-top:0.3em;">Same risk in astronomy: a model trained on several surveys can learn <strong>the survey</strong> instead of <strong>the sky</strong>.</p>
+                    <!-- step 2: the same risk in astronomy -->
+                    <p class="fragment" data-fragment-index="2" style="font-size:0.7em; opacity:0.9; margin:0.5em 0 0;">Same risk in astronomy: a model trained on several surveys can learn <strong>the survey</strong> instead of <strong>the sky</strong>.</p>
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): generator metric here (generated W-jet mass, 1.1%) is not the one in the table of slide 5f (change of the generator output, 3.3%). Both are in the paper, but the audience will see two different "original" numbers for the generator. -->
                 <!-- 5c-bis: the flaw sits in the shared representation -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.2rem 2rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
-                    <h3 class="slide-title highlight" style="text-align:left;">The flaw is in the representation: every task inherits it</h3>
+                    <h3 class="slide-title highlight" style="text-align:left;">Every downstream task inherits it</h3>
                     <p style="text-align:left; font-size:0.75em; margin:0.2em 0 0.8em;">One soft photon, three different outputs of the same model:</p>
                     <div style="display:flex; gap:1rem; text-align:left;">
                         <div style="flex:1 1 0; padding:0.7em 0.9em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
@@ -1021,21 +1105,70 @@
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.2rem 2rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
                     <h3 class="slide-title highlight" style="text-align:left;">Repairing the weights directly</h3>
-                    <div style="display:flex; gap:1.2rem; align-items:center; text-align:left;">
-                        <div style="flex:1 1 54%;">
-                            <table style="width:100%; border-collapse:collapse; font-size:0.56em; text-align:left;">
+                    <div style="display:flex; gap:1.4rem; align-items:center; text-align:left;">
+                        <div style="flex:0 0 40%;">
+                            <table style="width:100%; border-collapse:collapse; font-size:0.62em; line-height:1.2; text-align:left;">
                                 <tr style="border-bottom:1px solid rgba(255,255,255,0.3);">
-                                    <th style="padding:0.3em 0.5em;">Repair</th><th style="padding:0.3em 0.5em;">Flaw left</th><th style="padding:0.3em 0.5em;">Weights changed</th>
+                                    <th style="padding:0.25em 0.4em;">Repair</th><th style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">Flaw left</th><th style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">Weights</th>
                                 </tr>
-                                <tr><td style="padding:0.3em 0.5em;"><strong>Fine-tuning</strong><br><span style="opacity:0.7;">retrain with gradients</span></td><td style="padding:0.3em 0.5em;">6%</td><td style="padding:0.3em 0.5em;">63&nbsp;240</td></tr>
-                                <tr class="fragment" data-fragment-index="1"><td style="padding:0.3em 0.5em;"><strong>SAE edit</strong><br><span style="opacity:0.7;">remove 3 latent directions</span></td><td style="padding:0.3em 0.5em;">11%</td><td style="padding:0.3em 0.5em;"><span style="color: rgba(255,90,90,1);">1&nbsp;533</span></td></tr>
-                                <tr class="fragment" data-fragment-index="2"><td style="padding:0.3em 0.5em;"><strong>Weight-space programming</strong><br><span style="opacity:0.7;">LLM agents edit the weights:<br>no gradients, 50 queries</span></td><td style="padding:0.3em 0.5em;"><span style="color: rgba(255,90,90,1);">5%</span></td><td style="padding:0.3em 0.5em;">~10&nbsp;000</td></tr>
+                                <tr><td style="padding:0.25em 0.4em;"><strong>Fine-tuning</strong><br><span style="opacity:0.7; font-size:0.85em;">gradients</span></td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">6%</td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">63&nbsp;240</td></tr>
+                                <tr class="fragment" data-fragment-index="1"><td style="padding:0.25em 0.4em;"><strong>SAE edit</strong><br><span style="opacity:0.7; font-size:0.85em;">3 latents removed</span></td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">11%</td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;"><span style="color: rgba(255,90,90,1);">1&nbsp;533</span></td></tr>
+                                <tr class="fragment" data-fragment-index="2"><td style="padding:0.25em 0.4em;"><strong>Weight-space programming</strong><br><span style="opacity:0.7; font-size:0.85em;">LLM agents</span></td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;"><span style="color: rgba(255,90,90,1);">5%</span></td><td style="padding:0.25em 0.35em; white-space:nowrap; width:1%; text-align:right;">~10&nbsp;000</td></tr>
                             </table>
-                            <p style="font-size:0.5em; opacity:0.7; margin:0.5em 0 0;">Smallest model, 3.3M weights. W-jet efficiency back to 78&ndash;79% in all three.</p>
+                            <p style="font-size:0.48em; opacity:0.7; margin:0.6em 0 0;">Smallest model, 3.3M weights.<br>W-jet efficiency back to 78&ndash;79% in all three.</p>
                         </div>
-                        <div class="fragment" data-fragment-index="3" style="flex:1 1 46%; text-align:center;">
-                            <img data-src="plots/wsp_latent_umap_orig_vs_wsp_hd.png" class="plain" style="width:100%; max-height:250px; object-fit:contain; margin:0; border-radius:8px; background:#fff;"></img>
-                            <p style="font-size:0.5em; opacity:0.85; margin:0.2em 0 0;">After repair, the tampered jets are back with their own kind.</p>
+                        <!-- right: one scheme per method, stacked in one grid cell -->
+                        <div style="flex:1 1 0; min-width:0; display:grid; align-items:center; justify-items:center;">
+                            <div class="fragment fade-out" data-fragment-index="1" style="grid-area:1/1; width:100%;">
+                                <div style="display:flex; flex-direction:column; align-items:center; gap:0.7rem;">
+                                    <div style="font-size:0.85em;">\[ \mathcal{L}_{\mathrm{FT}} = \mathcal{L}_{\mathrm{hold}} + \lambda\,\mathcal{L}_{\mathrm{IC}} + \mu\,\mathcal{L}_{\mathrm{phys}} \]</div>
+                                    <div style="display:grid; grid-template-columns:auto auto; column-gap:0.8em; row-gap:0.35em; align-items:baseline; text-align:left; font-size:0.62em; line-height:1.3;">
+                                        <span style="text-align:right;">\(\mathcal{L}_{\mathrm{hold}}\)</span><span>keep clean-jet predictions</span>
+                                        <span style="text-align:right;">\(\mathcal{L}_{\mathrm{IC}}\)</span><span style="color: rgba(255,90,90,1);">ignore soft particles</span>
+                                        <span style="text-align:right;">\(\mathcal{L}_{\mathrm{phys}}\)</span><span>keep real physics</span>
+                                    </div>
+                                    <div style="text-align:center; font-size:0.58em; line-height:1.3; margin-top:0.3rem; padding:0.45em 0.9em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
+                                        <strong>Risk: <span style="color: rgba(255,90,90,1);">catastrophic forgetting</span></strong><br>
+                                        anything the loss does not protect can change.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="fragment fade-in-then-out" data-fragment-index="1" style="grid-area:1/1; width:100%;">
+                                <div style="background:#ffffff99; padding:0.8rem 1rem; box-sizing:border-box; border-radius:8px;">
+                                <svg viewBox="-70 0 600 420" style="display:block; width:100%; max-height:340px;" role="img" aria-label="SAE edit: the sparse latent that fires on soft particles is removed from the weights">
+                                    <defs>
+                                        <linearGradient id="se2-ro" x1="0" y1="0" x2="1" y2="0"><stop offset="0.5" stop-color="#ff0000"/><stop offset="0.5" stop-color="#ff5a00"/></linearGradient>
+                                        <linearGradient id="se2-oa" x1="0" y1="0" x2="1" y2="0"><stop offset="0.5" stop-color="#ff5a00"/><stop offset="0.5" stop-color="#ff9a00"/></linearGradient>
+                                        <linearGradient id="se2-three" x1="0" y1="0" x2="1" y2="0"><stop offset="0.333" stop-color="#ff0000"/><stop offset="0.333" stop-color="#ff5a00"/><stop offset="0.666" stop-color="#ff5a00"/><stop offset="0.666" stop-color="#ff9a00"/></linearGradient>
+                                    </defs>
+                                    <line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="60" x2="56" y2="90"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="60" x2="56" y2="200"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="60" x2="56" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="155" x2="56" y2="90"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="155" x2="56" y2="200"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="155" x2="56" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="245" x2="56" y2="90"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="245" x2="56" y2="200"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="245" x2="56" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="340" x2="56" y2="90"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="340" x2="56" y2="200"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.45" x1="-62" y1="340" x2="56" y2="310"/>
+                                    <rect x="40" y="48" width="80" height="304" rx="40" fill="rgba(255,255,255,0.35)" stroke="#8a9096" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                    <line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="90" x2="309" y2="40"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="200" x2="309" y2="40"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="310" x2="309" y2="40"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="90" x2="309" y2="85"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="200" x2="309" y2="85"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="310" x2="309" y2="85"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="90" x2="309" y2="130"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="200" x2="309" y2="130"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="310" x2="309" y2="130"/><line stroke="#b31b1b" stroke-width="1.6" stroke-dasharray="5 4" x1="104" y1="90" x2="309" y2="175"/><line stroke="#b31b1b" stroke-width="1.6" stroke-dasharray="5 4" x1="104" y1="200" x2="309" y2="175"/><line stroke="#b31b1b" stroke-width="1.6" stroke-dasharray="5 4" x1="104" y1="310" x2="309" y2="175"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="90" x2="309" y2="220"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="200" x2="309" y2="220"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="310" x2="309" y2="220"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="90" x2="309" y2="265"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="200" x2="309" y2="265"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="310" x2="309" y2="265"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="90" x2="309" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="200" x2="309" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.6" x1="104" y1="310" x2="309" y2="310"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="90" x2="309" y2="355"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="200" x2="309" y2="355"/><line stroke="#5f6368" stroke-width="1.4" stroke-linecap="round" opacity="0.16" x1="104" y1="310" x2="309" y2="355"/><circle cx="80" cy="90" r="24" fill="url(#se2-ro)" stroke="#202124" stroke-width="2.5"/><circle cx="80" cy="200" r="24" fill="url(#se2-oa)" stroke="#202124" stroke-width="2.5"/><circle cx="80" cy="310" r="24" fill="url(#se2-three)" stroke="#202124" stroke-width="2.5"/><circle cx="325" cy="40" r="16" fill="rgba(255,255,255,0.5)" stroke="#8a9096" stroke-width="1.5"/><circle cx="325" cy="85" r="16" fill="#ff0000" stroke="#202124" stroke-width="2.5"/><circle cx="325" cy="130" r="16" fill="rgba(255,255,255,0.5)" stroke="#8a9096" stroke-width="1.5"/><circle cx="325" cy="175" r="16" fill="#ff5a00" stroke="#202124" stroke-width="2.5"/><circle cx="325" cy="220" r="16" fill="rgba(255,255,255,0.5)" stroke="#8a9096" stroke-width="1.5"/><circle cx="325" cy="265" r="16" fill="url(#se2-ro)" stroke="#202124" stroke-width="2.5"/><circle cx="325" cy="310" r="16" fill="#ff9a00" stroke="#202124" stroke-width="2.5"/><circle cx="325" cy="355" r="16" fill="rgba(255,255,255,0.5)" stroke="#8a9096" stroke-width="1.5"/><circle cx="325" cy="175" r="22" fill="none" stroke="#b31b1b" stroke-width="2.5"/><path d="M308,158 L342,192 M342,158 L308,192" stroke="#202124" stroke-width="4" stroke-linecap="round"/>
+                                    <text x="80" y="390" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#3c4043">One layer of the model</text>
+                                    <text x="325" y="415" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#3c4043">Sparse latents</text>
+                                    <text x="358" y="173" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#b31b1b"><tspan x="358" dy="0">soft particles</tspan><tspan x="358" dy="20">&#8627; removed from</tspan><tspan x="372" dy="20">the weights</tspan></text>
+                                </svg>
+                                </div>
+                            </div>
+                            <div class="fragment" data-fragment-index="2" style="grid-area:1/1; width:100%;">
+                                <svg viewBox="0 0 520 360" style="display:block; width:100%; max-height:400px;" role="img" aria-label="Weight-space programming: an LLM agent reads the code and the weights, queries an evaluation tool up to 50 times, and writes edited weights">
+                                    <defs><marker id="wp-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#d9dee7"/></marker><marker id="wp-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="rgba(255,90,90,1)"/></marker></defs>
+                                    <rect x="14" y="60" width="190" height="96" rx="12" fill="rgba(0,0,0,0.4)" stroke="rgba(255,90,90,1)" stroke-width="2"/>
+                                    <text x="109" y="96" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#ffffff">LLM agent</text>
+                                    <text x="109" y="120" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">reads the code and the weights</text>
+                                    <rect x="316" y="60" width="190" height="96" rx="12" fill="rgba(0,0,0,0.4)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/>
+                                    <text x="411" y="96" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" fill="#ffffff">Evaluation tool</text>
+                                    <text x="411" y="120" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">runs the model</text>
+                                    <path d="M208,92 L310,92" fill="none" stroke="rgba(255,90,90,1)" stroke-width="2.4" marker-end="url(#wp-r)"/><text x="259" y="84" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)">query</text>
+                                    <path d="M312,128 L210,128" fill="none" stroke="#d9dee7" stroke-width="2" marker-end="url(#wp-w)"/><text x="260" y="146" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#d9dee7">answer</text>
+                                    <text x="316" y="190" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#ffffff">A query returns:</text>
+                                    <text x="316" y="212" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#d9dee7"><tspan x="316" dy="0">&bull; predictions</tspan><tspan x="316" dy="20">&bull; internal activations</tspan><tspan x="316" dy="20">&bull; score of an edit</tspan></text>
+                                    <text x="14" y="190" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="rgba(255,90,90,1)">50 queries, no gradients</text>
+                                    <path d="M109,204 L109,268" fill="none" stroke="#e3b341" stroke-width="2.4" marker-end="url(#wp-y)"/>
+                                    <defs><marker id="wp-y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e3b341"/></marker></defs>
+                                    <rect x="14" y="274" width="190" height="44" rx="10" fill="rgba(0,0,0,0.4)" stroke="#e3b341" stroke-width="2"/><text x="109" y="302" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#e3b341">edited weights</text>
+                                </svg>
+                            </div>
                         </div>
                     </div>
                     </div>
@@ -1050,23 +1183,30 @@
                     </div>
                 </section>
 
+                <!-- CHECK (science pass): "it repairs ... the generator and a new regression head" is true for WSP; fine-tuning leaves 5.0 GeV on the regression head (visible-photon control: 2.0 GeV) and the SAE edit leaves 2.0% on the generator (control: 1.8%). "without retraining" does not apply to the fine-tuning baseline. -->
                 <!-- 5f: is the representation itself repaired? -->
                 <section>
                     <div style="background: rgba(0,0,0,0.55); padding: 1.2rem 2rem; border-radius: 12px; max-width: 95%; margin: auto; backdrop-filter: blur(2px);">
                     <h3 class="slide-title highlight" style="text-align:left;">Is the representation itself repaired?</h3>
-                    <table style="width:100%; border-collapse:collapse; font-size:0.56em; text-align:left; margin-top:0.4em;">
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.3);">
-                            <th style="padding:0.35em 0.6em;">After one soft photon</th><th style="padding:0.35em 0.6em;">Original</th><th style="padding:0.35em 0.6em;">Fine-tuning</th><th style="padding:0.35em 0.6em;">SAE edit</th><th style="padding:0.35em 0.6em;">Weight-space<br>programming</th><th style="padding:0.35em 0.6em; opacity:0.7;">Visible photon<br>(3&nbsp;GeV)</th>
-                        </tr>
-                        <tr><td style="padding:0.35em 0.6em;"><strong>Nine taggers</strong><br><span style="opacity:0.7;">signal jets kept, target 80%</span></td><td style="padding:0.35em 0.6em;"><span style="color: rgba(255,90,90,1);">12&ndash;61%</span></td><td style="padding:0.35em 0.6em;">74&ndash;79%</td><td style="padding:0.35em 0.6em;">75&ndash;80%</td><td style="padding:0.35em 0.6em;">78&ndash;80%</td><td style="padding:0.35em 0.6em;">&ndash;</td></tr>
-                        <tr class="fragment" data-fragment-index="1"><td style="padding:0.35em 0.6em;"><strong>Which dataset?</strong><br><span style="opacity:0.7;">probability of &ldquo;the other one&rdquo;</span></td><td style="padding:0.35em 0.6em;"><span style="color: rgba(255,90,90,1);">0.85</span></td><td style="padding:0.35em 0.6em;">0.06</td><td style="padding:0.35em 0.6em;">0.02</td><td style="padding:0.35em 0.6em;">0.04</td><td style="padding:0.35em 0.6em;">&ndash;</td></tr>
-                        <tr class="fragment" data-fragment-index="2"><td style="padding:0.35em 0.6em;"><strong>New regression head</strong><br><span style="opacity:0.7;">shift of the predicted jet mass</span></td><td style="padding:0.35em 0.6em;"><span style="color: rgba(255,90,90,1);">10.6&nbsp;GeV</span></td><td style="padding:0.35em 0.6em;">5.0&nbsp;GeV</td><td style="padding:0.35em 0.6em;">1.1&nbsp;GeV</td><td style="padding:0.35em 0.6em;">1.1&nbsp;GeV</td><td style="padding:0.35em 0.6em;">2.0&nbsp;GeV</td></tr>
-                        <tr class="fragment" data-fragment-index="3"><td style="padding:0.35em 0.6em;"><strong>Generator</strong><br><span style="opacity:0.7;">change of its output step</span></td><td style="padding:0.35em 0.6em;"><span style="color: rgba(255,90,90,1);">3.3%</span></td><td style="padding:0.35em 0.6em;">1.4%</td><td style="padding:0.35em 0.6em;">2.0%</td><td style="padding:0.35em 0.6em;">1.0%</td><td style="padding:0.35em 0.6em;">1.8%</td></tr>
-                    </table>
-                    <p style="font-size:0.5em; opacity:0.7; margin:0.5em 0 0; text-align:left;">Smallest model. Repairs built on W and QCD jets only, using the classifier outputs.</p>
+                    <div style="display:flex; gap:1.2rem; align-items:center; text-align:left; margin-top:0.3em;">
+                        <div style="flex:1 1 0; min-width:0; text-align:center;">
+                            <img data-src="plots/wsp_latent_umap_orig_vs_wsp_hd.png" class="plain" style="width:100%; max-height:300px; object-fit:contain; margin:0; border-radius:8px; background:#fff;"></img>
+                            <p style="font-size:0.5em; opacity:0.85; margin:0.2em 0 0;">After repair, the tampered jets are back with their own kind.</p>
+                        </div>
+                        <div class="fragment" data-fragment-index="1" style="flex:0 0 46%;">
+                            <table style="width:100%; border-collapse:collapse; font-size:0.5em; line-height:1.2; text-align:left;">
+                                <tr style="border-bottom:1px solid rgba(255,255,255,0.3);">
+                                    <th style="padding:0.3em 0.4em;">After one soft photon</th><th style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">Original</th><th style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">Fine-tuned</th><th style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">SAE</th><th style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">WSP</th>
+                                </tr>
+                                <tr><td style="padding:0.3em 0.4em;"><strong>Wrong dataset</strong><br><span style="opacity:0.7; font-size:0.85em;">probability the jet is assigned to it</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;"><span style="color: rgba(255,90,90,1);">0.85</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">0.06</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">0.02</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">0.04</td></tr>
+                                <tr><td style="padding:0.3em 0.4em;"><strong>New mass regression head</strong><br><span style="opacity:0.7; font-size:0.85em;">shift of the jet mass, GeV</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;"><span style="color: rgba(255,90,90,1);">10.6</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">5.0</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">1.1</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">1.1</td></tr>
+                                <tr><td style="padding:0.3em 0.4em;"><strong>Generator</strong><br><span style="opacity:0.7; font-size:0.85em;">change of its output, %</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;"><span style="color: rgba(255,90,90,1);">3.3</span></td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">1.4</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">2.0</td><td style="padding:0.3em 0.4em; white-space:nowrap; text-align:right;">1.0</td></tr>
+                            </table>
+                        </div>
+                    </div>
 
                     <!-- Takeaway -->
-                    <div class="fragment" data-fragment-index="4" style="display:flex; gap:1rem; text-align:left; font-size:0.58em; line-height:1.3; margin-top:0.6em;">
+                    <div class="fragment" data-fragment-index="2" style="display:flex; gap:1rem; text-align:left; font-size:0.58em; line-height:1.3; margin-top:0.6em;">
                         <div style="flex:1 1 0; padding:0.5em 0.7em; border-top:3px solid rgba(255,90,90,0.9); background:rgba(0,0,0,0.3); border-radius:6px;">
                             <strong>Interpretability becomes a tool:</strong><br>
                             Find the flaw, understand its origin, <span style="color: rgba(255,90,90,1);">fix it</span>, without retraining the model.
@@ -1126,13 +1266,13 @@
             <section  data-background-image="../assets/shared/gen_intro_img.png">
                 <div class="title-panel">
 
-                    <h1>Thank you ! </h1>
+                    <h1>Thank you!</h1>
                 
-                <p class="meta">Contact : raphael.bonnet-guerrini@unimi.it</p>
+                <p class="meta">Contact: raphael.bonnet-guerrini@unimi.it</p>
 
                     <img src="../assets/shared/3.svg" style="width: 200px;">
                 <p class="meta" style="font-size: small; text-align:center">
-                         This work was supported by from the European Union's Horizon Europe research and innovation programme under the Marie Sklodowska-Curie grant agreement No 101168829, Challenging AI with Challenges from Physics: How to solve fundamental problems in Physics by AI and vice versa (AIPHY). 
+                         This work was supported by the European Union's Horizon Europe research and innovation programme under the Marie Sk&lstrok;odowska-Curie grant agreement No 101168829, Challenging AI with Challenges from Physics: How to solve fundamental problems in Physics by AI and vice versa (AIPHY). 
                 </p>
             </div>
             </section>
@@ -1141,7 +1281,8 @@
             <!-- Backup -->
             <section data-background-gradient="linear-gradient(to bottom, black, grey)">
                 <section>
-                    <h3 class="slide-title highlight" style="text-align:left;">Backup: what the agent actually does</h3>
+                    <!-- CHECK (science pass): "39 queries, 75 minutes" and the quoted logs are not in the arXiv paper (they come from the co-author deck); "142 weights" matches the paper (smallest edit of the runs). -->
+                <h3 class="slide-title highlight" style="text-align:left;">Backup: what the agent actually does</h3>
                     <p style="text-align:left; font-size:0.65em; margin:0.2em 0 0.6em;">One run on the smallest model. The agent is given the target predictions, <strong>not the flaw</strong>: 39 queries, 75 minutes, no gradients.</p>
                     <div style="display:grid; grid-template-columns:5.5em 1fr; column-gap:1em; row-gap:0.7em; text-align:left;">
                         <div style="font-family:monospace; font-size:0.5em; opacity:0.6; padding-top:0.15em;">query 4<br>04:33</div><div style="font-family:monospace; font-size:0.5em; line-height:1.45;">Clean jets plus one added particle with random pid [&hellip;]. I expect the reference to equal orig(clean) for soft neutrals (pT&lt;0.8, E&lt;1.8) and not otherwise; this maps the drop rule.</div>
